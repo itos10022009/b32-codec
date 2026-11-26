@@ -1,0 +1,13 @@
+[package]
+name = "b32-codec"
+version = "0.1.0"
+edition = "2021"
+authors = ["itos10022009"]
+license = "MIT"
+description = "Base32 encode and decode CLI with padding control."
+
+[lib]
+name = "b32core"
+path = "src/lib.rs"
+
+[dependencies]
